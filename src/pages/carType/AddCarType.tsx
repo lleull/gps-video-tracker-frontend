@@ -1,11 +1,12 @@
-import { useState, FormEvent } from 'react';
+import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
 const AddCarType = () => {
   const navigate = useNavigate();
   const [carType, setCarType] = useState('');
 
-  const handleSubmit = (e: FormEvent) => {
+
+  const handleSubmit = (e: any) => {
     e.preventDefault();
     console.log('Car type submitted:', carType);
     alert(`Car type "${carType}" added successfully! Check console for data.`);

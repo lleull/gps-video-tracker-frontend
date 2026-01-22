@@ -1,4 +1,4 @@
-import { useState, FormEvent } from 'react';
+import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
 const AddClient = () => {
@@ -9,7 +9,8 @@ const AddClient = () => {
     password: '',
   });
 
-  const handleSubmit = (e: FormEvent) => {
+
+  const handleSubmit = (e:any) => {
     e.preventDefault();
     console.log('Client submitted:', formData);
     alert('Client added successfully! Check console for form data.');

@@ -1,5 +1,6 @@
-import { useState, FormEvent } from 'react';
+import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+
 
 const AddTruck = () => {
   const navigate = useNavigate();
@@ -14,7 +15,7 @@ const AddTruck = () => {
   const [truckImagePreview, setTruckImagePreview] = useState<string | null>(null);
   const [driverImagePreview, setDriverImagePreview] = useState<string | null>(null);
 
-  const handleSubmit = (e: FormEvent) => {
+  const handleSubmit = (e:any) => {
     e.preventDefault();
     console.log('Form submitted:', {
       ...formData,
